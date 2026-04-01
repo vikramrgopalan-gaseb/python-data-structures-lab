@@ -44,33 +44,37 @@ def combine_foods():
     foods = ('Pizza', 'Sushi', 'Tacos')
     meal = ''
     for food in foods:
-        meal += food
+        meal = meal + food
     
     return meal
 
  # Call the function and print the result
 print('Exercise 2:', combine_foods())
 
-# # Exercise 3: Slicing Tuples
-# #
-# # Using the slice operator, assign a new tuple containing only the last two food strings in the foods to a variable named last_two_foods.
+# Exercise 3: Slicing Tuples
+#
+# Using the slice operator, assign a new tuple containing only the last two food strings in the foods to a variable named last_two_foods.
 
-# def slice_foods():
-#     # your code here
+def slice_foods():
+     # your code here
+    foods = ('Pizza', 'Sushi', 'Tacos')
+    last_two_foods = foods[1:]
 
-# # Call the function and print the result
-# print('Exercise 3:', slice_foods())
+    return last_two_foods
 
-# # Exercise 4: Dictionaries and String Formatting
-# #
-# # Create a dictionary named home_town containing the keys of city, state, and population.
-# # Using the home_town dictionary, assign to a variable named home_town_message a string with this format: “I was born in <city>, <state> - population of <population>”
+# Call the function and print the result
+print('Exercise 3:', slice_foods())
 
-# def hometown_info():
-#     # your code here
+# Exercise 4: Dictionaries and String Formatting
+#
+# Create a dictionary named home_town containing the keys of city, state, and population.
+# Using the home_town dictionary, assign to a variable named home_town_message a string with this format: “I was born in <city>, <state> - population of <population>”
 
-# # Call the function and print the result
-# print('Exercise 4:', hometown_info())
+ def hometown_info():
+     # your code here
+
+# Call the function and print the result
+ print('Exercise 4:', hometown_info())
 
 # # Exercise 5: Iterating Over Dictionary Items
 # #
