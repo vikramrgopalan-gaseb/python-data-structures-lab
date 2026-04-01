@@ -70,11 +70,20 @@ print('Exercise 3:', slice_foods())
 # Create a dictionary named home_town containing the keys of city, state, and population.
 # Using the home_town dictionary, assign to a variable named home_town_message a string with this format: “I was born in <city>, <state> - population of <population>”
 
- def hometown_info():
+def hometown_info():
      # your code here
+    home_town = {
+        "city": "Denver",
+        "state": "Colorado",
+        "population": 10000000
+    }
+
+    home_town_message = "I was born in " + home_town["city"] + ", " + home_town["state"] + " - population of " + str(home_town["population"])
+    
+    return home_town_message
 
 # Call the function and print the result
- print('Exercise 4:', hometown_info())
+print('Exercise 4:', hometown_info())
 
 # # Exercise 5: Iterating Over Dictionary Items
 # #
